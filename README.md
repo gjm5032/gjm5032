@@ -5,7 +5,7 @@ Soy HyunJun ¡Encantado!
 Hablo un poco de español.
 
 <!-- DUOLINGO_STREAK:START -->
-Estudio español en Duolingo — maybe day 355 by now, if I haven't broken my streak. ㅎㅅㅎ
+Estudio español en Duolingo — maybe day 347 by now, if I haven't broken my streak. ㅎㅅㅎ
 <!-- DUOLINGO_STREAK:END -->
 
 Anyway, Let me introduce myself
@@ -23,13 +23,25 @@ To pursue this dream, I decided to study **Human-Centered AI Engineering at Sang
 
 Since then, I've been working hard to build a strong foundation in AI.
 
-My current GPA is **4.02 / 4.5** (not perfect, but not too bad, I guess), and I'm planning to graduate early.
-
 For my graduation project, I'm currently building a **long-term memory conversational agent**.
 
 I'm especially focusing on the memory system — how an AI can remember important information from past conversations, retrieve it when needed, and use it to maintain meaningful long-term interactions.
 
 It's still a work in progress, but I hope this project brings me one step closer to building an AI like **Samantha**.
+
+## What am I researching now?
+
+Recently, I've been curious about one question:
+
+**When an AI remembers something, how much should it trust that memory?**
+
+LLMs already follow an **instruction hierarchy** — system instructions come first, then the user, then the conversation history.
+But long-term memory doesn't really have a place in it yet.
+
+So I'm studying **where memory should sit in the instruction hierarchy**, and how an AI should decide which memory to follow when its memories disagree — not just by which one is newer, but by where it came from.
+
+It's still in the early stages, but I think it matters.
+Remembering is one thing — knowing which memories to trust is another.
 
 ## Projects
 
